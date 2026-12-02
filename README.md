@@ -863,3 +863,8 @@ tinybrain export --checkpoint out/medium/rl/ckpt.pt --out release/my-medium --st
 - MOPD: Multi-Teacher On-Policy Distillation — https://arxiv.org/abs/2606.30406 ；CA-MOPD — https://arxiv.org/abs/2610.26950
 - reasoning-gym — https://github.com/open-thought/reasoning-gym
 - 数据集的每个来源见 `dataset/sources.py`
+
+###  own
+--- https://github.com/logitcai/tinybrain --知乎：从零做一个中文小模型：600 亿 token 数据、mHC + Engram 结构、到强化学习的全流程（开源） https://github.com/logitcai/tinybrain
+
+
