@@ -1,0 +1,21 @@
+# 数据（原始下载、洗好的、后训练原料、做出来的数据集）都不进仓库；数据集发布在 ModelScope
+data/
+*.tmp
+
+# 训练产物
+out/
+
+# 环境和缓存
+__pycache__/
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+.cache/
+.vscode/
+.DS_Store
+.superpowers/
+
+# 测试只留在本地，不发布
+tests/
