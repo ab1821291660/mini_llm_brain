@@ -8,6 +8,7 @@
 [![模型 ModelScope](https://img.shields.io/badge/%E6%A8%A1%E5%9E%8B-ModelScope-15965a)](https://www.modelscope.cn/models/caiwangzsnm/TinyBrain-Medium-Chat-20261119-RC1)
 [![GitHub stars](https://img.shields.io/github/stars/logitcai/tinybrain?color=15965a)](https://github.com/logitcai/tinybrain/stargazers)
 
+
 **从一个字开始，自己做一个中文大模型。**
 
 60B token 开源中文数据 · 自己训的分词器 · 预训练到强化学习的全流程 · 专门为古文和诗词练过
